@@ -13,8 +13,8 @@ alias cd..='cd ..'
 
 ## a quick way to get out of current directory ##
 alias ..='cd ..'
-alias ...='cd ../../../'
-alias ....='cd ../../../../'
+alias ...='cd ../../'
+alias ....='cd ../../../'
 alias .....='cd ../../../../'
 alias .4='cd ../../../../'
 alias .5='cd ../../../../..'
@@ -84,15 +84,9 @@ alias -g TE=" 2>&1 | tee temp.log"
 alias dud='du -d 1 -h'
 (( $+commands[duf] )) || alias duf='du -sh *'
 
-alias h='history'
 alias help='man'
-alias p='ps -f'
 alias sortnr='sort -n -r'
 alias unexport='unset'
-
-alias rm='rm -i'
-alias cp='cp -i'
-alias mv='mv -i'
 
 # zsh is able to auto-do some kungfoo
 # depends on the SUFFIX :)
